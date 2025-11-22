@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Canvas to Calendar",
+  "version": "1.0",
+  "description": "Scrapes Canvas events and creates Add-to-Google-Calendar links",
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": "images/logo.png"
+  }
+}
